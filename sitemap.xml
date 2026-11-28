@@ -38,9 +38,15 @@
   </url>
   <url>
     <loc>https://tianmahuifu.cn/tools.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://tianmahuifu.cn/disk-tool.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tianmahuifu.cn/check.html</loc>
