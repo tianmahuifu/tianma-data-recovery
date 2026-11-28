@@ -7,7 +7,7 @@
  * ⚠️ 每次改本文件（尤其改 PRECACHE 清单）都必须升 CACHE 版本号，
  *    否则老访客的 SW 不会重新安装，会一直用旧缓存逻辑。
  */
-const CACHE = 'tianma-data-v2';
+const CACHE = 'tianma-data-v3';
 
 // 预缓存：核心骨架（页面本身），保证断网时能打开。
 // 各子页面不预缓存 —— network-first 会在首次访问时自动缓存，避免首访下载全部页面。
