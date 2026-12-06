@@ -903,3 +903,8 @@ a.num:hover{color:var(--accent);text-decoration:underline;text-underline-offset:
 @media (max-width:600px){.steps-mini{grid-template-columns:1fr}
   .steps-mini .sm:nth-child(odd){border-right:0}
   .steps-mini .sm:last-child{border-bottom:0}}
+
+/* 下载量角标：接口未就绪时不显示，避免闪一个「—」 */
+.t-dl{display:none;margin-top:14px;font-size:13px;color:var(--ink-3);letter-spacing:.02em}
+.t-dl.is-loaded{display:block}
+.t-dl b{color:var(--accent);font-weight:600;font-family:var(--tnum)}

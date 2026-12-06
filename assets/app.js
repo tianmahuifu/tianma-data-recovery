@@ -1684,3 +1684,21 @@ const PAGE_LABEL = {
   lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('shot-close')) close(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
 })();
+
+/* 下载量：从本站 /updates/dl-stats.json 读取（GitHub 历史 + 本站新增）。
+   仅自有域名有该接口；其他通道 fetch 失败时保持隐藏。 */
+(() => {
+  if (!document.querySelector('[data-dl]')) return;
+  fetch('/updates/dl-stats.json?t=' + Date.now())
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(d => {
+      document.querySelectorAll('[data-dl]').forEach(el => {
+        const n = d.tools && d.tools[el.dataset.dl];
+        if (typeof n !== 'number') return;
+        const b = el.querySelector('b');
+        if (b) b.textContent = n.toLocaleString('zh-CN');
+        el.classList.add('is-loaded');
+      });
+    })
+    .catch(() => {});
+})();
