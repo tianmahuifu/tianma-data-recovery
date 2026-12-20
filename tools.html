@@ -133,16 +133,16 @@
               </svg>
             </span>
             <div>
-              <span class="tool-ver">v1.9.1 · 发布于 2026-11-28</span>
+              <span class="tool-ver">v2.0.1 · 发布于 2026-12-20</span>
               <h3>天马一站式磁盘检测工具</h3>
               <p class="tool-sub">
-                Windows 上的磁盘体检工具：日常查看状态、SMART 和读取能力时<strong>只读</strong>，
-                另有需单独确认的容量写读验证。可导出报告，不做数据恢复。
+                Windows 上的磁盘体检工具：在同一窗口查看 SMART、扫描坏道、监控速度和浏览扇区。
+                容量验证默认只读初筛，完整写读验证仅限已备份的空盘，需再次确认。
               </p>
               <div class="tool-tags">
                 <span class="tool-tag ok">免费</span>
                 <span class="tool-tag">Windows 10 / 11 x64</span>
-                <span class="tool-tag">安装包约 3.15 MB</span>
+                <span class="tool-tag">安装包约 3.43 MB</span>
                 <span class="tool-tag">常规检测只读</span>
               </div>
             </div>
@@ -157,8 +157,8 @@
         <ul class="tool-feats">
           <li><span><b>健康概览</b>　SMART 读数、通电时长、温度、综合检测评分，并列出扣分依据</span></li>
           <li><span><b>坏道扫描</b>　按读取区域聚合的网格，标出读取中 / 读取错误 / 未完成区域</span></li>
-          <li><span><b>速度概览</b>　顺序读取曲线、平均与区间峰值、随机 4K 读取结果，另带最近 60 秒的实时读写曲线</span></li>
-          <li><span><b>扇区查看</b>　只读取原始扇区内容，按 LBA 跳转、逐范围翻页</span></li>
+          <li><span><b>速度监控</b>　顺序读取曲线、平均与区间峰值、随机 4K 读取结果，另带最近 60 秒的实时读写曲线</span></li>
+          <li><span><b>扇区查看</b>　在主窗口内只读浏览，支持全盘拖动、滚轮和 LBA 跳转</span></li>
           <li><span><b>报告导出</b>　复制文本 / 导出 JPEG 报告卡 / 导出网页报告</span></li>
           <li><span><b>托盘监控</b>　每块盘一个温度图标，SMART 异常弹系统通知</span></li>
         </ul>
@@ -210,7 +210,7 @@
         </h2>
       </div>
       <p data-reveal data-reveal-delay="2" style="max-width:46ch">
-        整个过程只读，不写盘、不格式化、不修复。有拿不准的地方，先把报告导出来发我们看。
+        常规体检只读。完整容量验证是单独的写入测试，请先备份并清空目标卷。
       </p>
     </div>
 
@@ -228,12 +228,12 @@
       <div class="sm">
         <span class="sm-n">STEP 03</span>
         <h4>常规检测</h4>
-        <p>选「全部磁盘」或指定某一块，看综合评分、SMART 读数与技术细节。不确定就先跑这一遍。</p>
+        <p>在「磁盘概览」中核对型号，选择「检测此盘」或「一键检测全部」。综合评分在「检测报告」里查看。</p>
       </div>
       <div class="sm">
         <span class="sm-n">STEP 04</span>
         <h4>扫描坏道 / 测速</h4>
-        <p>在<strong>同一个窗口</strong>的「坏道扫描」「速度概览」页签里看网格和曲线，不会另弹窗口。</p>
+        <p>在<strong>同一个窗口</strong>的「坏道扫描」「速度监控」页签里看网格和曲线，不会另弹窗口。</p>
       </div>
       <div class="sm">
         <span class="sm-n">STEP 05</span>
@@ -243,7 +243,7 @@
     </div>
 
     <div class="pricing-notes" style="margin-top:26px" data-reveal>
-      <span class="note-chip"><b>只读</b>　不创建测试文件、不修改数据、不格式化</span>
+      <span class="note-chip"><b>常规体检只读</b>　完整容量验证会写入测试文件</span>
       <span class="note-chip"><b>不上传</b>　默认不开机自启，不替你把报告传到任何地方</span>
       <span class="note-chip dim">同一个窗口内切页签，不会自动结束正在跑的任务</span>
     </div>
@@ -286,9 +286,9 @@
         </h3>
         <ul>
           <li><span><b>不做数据恢复</b>　不扫描文件系统找文件、不恢复删除的照片，那是我们门店的业务，不是这个工具</span></li>
-          <li><span><b>不给寿命预测</b>　机械盘通常没有 SSD 那种耐久百分比，我们不会按通电小时推算「还能用多久」</span></li>
+          <li><span><b>不保证故障日期</b>　剩余天数是工程估算，缺少有效读数或历史时可能没有估算值</span></li>
           <li><span><b>不下"坏 / 没坏"的判决</b>　评分不是性能分、不是寿命分；正常结论只表示这次快速检查没看到异常</span></li>
-          <li><span><b>不写盘、不修复</b>　不修复文件系统、不格式化、不「优化」，也不替你做任何写入决定</span></li>
+          <li><span><b>不自动修复</b>　不修复文件系统、不格式化；完整容量验证需手动选中、勾选备份并再次确认</span></li>
         </ul>
       </div>
     </div>
@@ -311,7 +311,7 @@
         </h2>
       </div>
       <p data-reveal data-reveal-delay="2" style="max-width:46ch">
-        先说验收做到哪一步：<strong>29 组自动化回归与界面预览检查已通过</strong>，安装器在<strong>隔离命名空间完成 81 项验收</strong>，覆盖首装、重复安装、升级迁移、卸载，以及快捷方式与用户文件的保留。下面这些，是这轮<strong>还没覆盖</strong>或<strong>做不到</strong>的地方。我们宁可你没下载，也不想你装完才发现。
+        v2.0.1 通过了 37 项程序测试、3 项健康模块测试和四种窗口尺寸的界面检查。测试使用模拟数据，未做实盘写入验收。
       </p>
     </div>
 
@@ -327,35 +327,35 @@
         <span class="fi-ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
         <div>
           <h4>没有对真实物理磁盘做过长时间全盘扫描</h4>
-          <p>本版的验证集中在自动化回归、界面预览与隔离环境下的安装卸载流程。真机长时间扫描、各型号硬盘与 USB 桥接芯片的兼容性，还需要更多实际使用来补。</p>
+          <p>不同硬盘、USB 转接盒或驱动能提供的信息不同。读不到的字段不代表数值为零，也不等于设备损坏。</p>
         </div>
       </div>
       <div class="fine-item">
         <span class="fi-ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M4 20h16M7 20V9m5 11V4m5 16v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
         <div>
           <h4>安装流程的图形 UAC 路径尚未覆盖</h4>
-          <p>安装器验证走的是当前用户静默模式。默认管理员安装的图形 UAC 交互流程没有完整覆盖，遇到异常请把提示截图发我们。</p>
+          <p>本版未覆盖真实 UAC 弹窗和跨电脑升级、卸载流程。如遇异常，请保留提示截图。</p>
         </div>
       </div>
       <div class="fine-item">
         <span class="fi-ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18" stroke="currentColor" stroke-width="1.8"/></svg></span>
         <div>
           <h4>安装包大小与 SHA-256 可能随重打包变化</h4>
-          <p>本页标注的大小与哈希对应的是 v1.9.1 这一份安装包。如果我们后续重新打包同一版本号，数值会不同 —— 以本页当时显示的为准，下载后自己比对一遍最稳。</p>
+          <p>本页标注的大小与哈希对应的是 v2.0.1 这一份安装包。如果我们后续重新打包同一版本号，数值会不同 —— 以本页当时显示的为准，下载后自己比对一遍最稳。</p>
         </div>
       </div>
       <div class="fine-item">
         <span class="fi-ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H9a2 2 0 0 1 2 2v13.5a2 2 0 0 0-2-2H4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H15a2 2 0 0 0-2 2v13.5a2 2 0 0 1 2-2h5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
         <div>
           <h4>说明书里的界面图是 v1.8.11 版本</h4>
-          <p>这 12 页图解做于 v1.8.11。之后坏道扫描与速度概览的控件位置有调整，v1.8.17 起速度概览还多了实时读写曲线。判断依据和操作步骤仍然适用，具体按钮位置以程序内实际界面为准。</p>
+          <p>图解为旧版界面。新版从左侧导航进入「扇区查看」和「容量验证」，在右侧操作。缺少 WebView2 运行时会使用兼容界面。</p>
         </div>
       </div>
       <div class="fine-item">
         <span class="fi-ic" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-7.58 7-13a7 7 0 0 0-14 0c0 5.42 7 13 7 13z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9" r="2.4" stroke="currentColor" stroke-width="1.8"/></svg></span>
         <div>
-          <h4>国内下载不用绕 GitHub</h4>
-          <p>安装包放在本站服务器上，国内直连、支持断点续传；GitHub Releases 只留作历史版本存档。下载后记得核对 SHA-256。</p>
+          <h4>安装包可从官网直接下载</h4>
+          <p>安装包由官网直接提供。程序内检查更新使用 GitHub Releases，如连接超时，可改用官网下载安装。</p>
         </div>
       </div>
       <div class="fine-item">
@@ -385,13 +385,13 @@
     </div>
 
     <div class="faq" data-reveal>
-      <details><summary>这个工具会写入我的磁盘吗？</summary><p>常规检测、坏道扫描、速度概览<strong>全部只读</strong>，不创建测试文件、不修改数据、不格式化。工具里另有一个「移动存储容量验证」功能需要写入空盘，但那是必须你<strong>显式勾选确认</strong>才会启动的独立功能，普通检测不会碰到它。</p></details>
+      <details><summary>这个工具会写入我的磁盘吗？</summary><p>体检、坏道扫描、只读测速和扇区查看不会写入目标盘。新版工作台的「容量验证」默认只读初筛，初筛不能证明真实容量。<strong>完整容量验证会写入并回读测试文件</strong>，请先备份到其他设备并清空目标卷，核对盘符、勾选备份并再次确认。清理结束前不要拔盘。</p></details>
 
       <details><summary>Windows 提示「未知发布者」，是病毒吗？</summary><p>不是病毒提示，是<strong>没有代码签名证书</strong>的正常表现。安装包与主程序都还没做发布者签名，所以 Windows 按未知发布者提示。你可以按页面上的 SHA-256 核对文件是否与官方一致；核对一致只能证明文件没被中途改过，不代表我们做过安全认证。</p></details>
 
-      <details><summary>会不会偷偷开机自启、上传我的数据？</summary><p>默认<strong>不开机自启</strong>，也<strong>不替用户上传任何报告</strong>。开机自启的开关在首页右上方，由你自己切换，关掉会删除本程序的启动项。联网只用在一件事上：你在程序里点「检查新版本」时访问 GitHub Releases。</p></details>
+      <details><summary>会不会偷偷开机自启、上传我的数据？</summary><p>默认<strong>不开机自启</strong>，也<strong>不替用户上传任何报告</strong>。新版可在「偏好设置」中切换开机自启动，点击「检查更新」时会连接 GitHub Releases。</p></details>
 
-      <details><summary>机械盘为什么没有「耐久剩余」？</summary><p>机械盘通常没有 SSD 那种标准耐久百分比。识别为机械盘时，程序把 SSD 耐久字段标为「机械盘不适用」，温度、通电时长和错误指标仍然可以看，取决于设备与连接方式。其他软件显示的「预计剩余寿命 &gt;1000 日」属于它自己的模型估算，不是所有硬盘都能直接读出的标准字段，我们不会把这种估算冒充设备读数。</p></details>
+      <details><summary>机械盘为什么没有「耐久剩余」？</summary><p>机械盘没有统一的磨损百分比。可以查看设备上报的温度、通电时长和错误指标；展开详情可查看基准估算和属性趋势。估算天数并非硬盘直接上报，也不保证实际使用寿命。</p></details>
 
       <details><summary>「耐久剩余 98%」和「综合评分 100 分」矛盾吗？</summary><p>不矛盾。耐久剩余是按设备上报的已用值换算的（例如已用 2% 就显示剩余 98%）；综合检测评分是把 SMART 异常、底层读取和文件系统检查合成分值，并列出扣分依据。它<strong>不是性能评分，也不是寿命百分比</strong>。轻微正常磨损不等于故障，所以两个数字可以同时成立；100 分也不等于全新，或者以后一定不坏。</p></details>
 
